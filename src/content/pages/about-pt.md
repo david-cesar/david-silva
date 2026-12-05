@@ -28,7 +28,7 @@ qualquer outra pessoa possa entender e usar de forma intuitiva e valiosa.
 Longe do teclado: há alguns anos conduzo campanhas de RPG de mesa de Tormenta 20, um cenário 
 de RPG brasileiro. É um hobby para o qual também reservei uma sessão inteira nesse site, então
 fique atento que talvez você ache conteúdo desse "trabalho" por aqui, afinal, nada mais
-entretem do que ter que manter manter um mundo inteiro coerente ao longo de
+entretem do que ter que manter um mundo inteiro coerente ao longo de
 dezenas de sessões, com suas próprias tramas, personagens e regras reagindo em
 tempo real.
 
