@@ -62,7 +62,7 @@ os critérios de aceitação e os processos de revisão que precisam capturar os
 problemas. O fluxo fica mais autônomo porque essas outras partes passam a
 carregar mais responsabilidade.
 
-Demonstrações de workflows poderosos geralmente partem de times que possuem essas camadas bem definidas ou simplemente estão iniciando um projeto do zero. Uma equipe que mantém um sistema antigo talvez 
+Demonstrações de workflows poderosos geralmente partem de times que possuem essas camadas bem definidas ou simplesmente estão iniciando um projeto do zero. Uma equipe que mantém um sistema antigo talvez 
 não tenha testes confiáveis nem saiba ao certo por que algumas regras existem. 
 
 Colocar mais agentes em paralelo não resolve essas lacunas e pode, inclusive, apenas 
